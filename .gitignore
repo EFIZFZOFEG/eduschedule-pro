@@ -1,0 +1,38 @@
+# ============================================================
+# EduSchedule Pro — .gitignore
+# Fichiers à ne PAS envoyer sur GitHub
+# ============================================================
+
+# Fichier de configuration sensible (mots de passe, clés)
+.env
+backend/.env
+
+# Dépendances Node.js (trop volumineux, se réinstallent avec npm install)
+node_modules/
+frontend/node_modules/
+
+# Fichiers de build React (générés automatiquement)
+frontend/build/
+frontend/.cache/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Fichiers temporaires PHP
+*.tmp
+*.bak
+
+# Fichiers IDE
+.vscode/settings.json
+.idea/
+*.suo
+*.user
+
+# Uploads utilisateurs (données personnelles)
+backend/uploads/
